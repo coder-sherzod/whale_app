@@ -9,7 +9,7 @@ class WhaleApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: WhaleScreen3(),
+      home: WhaleScreen(),
       debugShowCheckedModeBanner: false,
     );
   }
